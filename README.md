@@ -6,7 +6,6 @@ Getting started:
 - Mounting the pen/cutter to the printer
 - Physical calibration
 - Using the software
-- Tuning settings
   
   
   
@@ -28,3 +27,9 @@ To set the proper height of the pen, home the printer, then compress the spring 
   
 __Using the Software__
 
+The software is intuitive, everything is labelled. I recommend 2.5mm for the pen down Z. The speeds are measured in mm/min not mm/sec, make sure you know what your printer can handle. Set the X/Y offsets and your good to go! Some other things are the exclusion zone at the top of the plate, this will match the Y offset of the print-tool.
+
+
+__Other Notes__
+
+A smooth plate is recommended for under the tool, as the textured plates can impact quality. Mounting the paper down is done with magnets, just make sure the toolhead won't collide with them.
