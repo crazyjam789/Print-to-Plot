@@ -21,8 +21,13 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout release code
-        uses: actions/checkout@v4
+      - name: Download HTML from Latest Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p public
+          gh release download --pattern "*.html" --dir public
+          mv public/*.html public/index.html
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
@@ -30,7 +35,7 @@ jobs:
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: '.'
+          path: 'public'
 
       - name: Deploy to GitHub Pages
         id: deployment
