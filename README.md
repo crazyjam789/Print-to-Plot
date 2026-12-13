@@ -33,3 +33,5 @@ The software is intuitive, everything is labelled. I recommend 2.5mm for the pen
 __Other Notes__
 
 A smooth plate is recommended for under the tool, as the textured plates can impact quality. Mounting the paper down is done with magnets, just make sure the toolhead won't collide with them.
+
+<!--AI was used in the creation of this project--> 
