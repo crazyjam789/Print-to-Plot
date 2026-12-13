@@ -24,7 +24,7 @@ DO NOT SECURE THE PEN IN THE HOLDER, WAIT UNTIL THE NEXT STEPS HAVE BEEN COMPLET
 
 __Physical Calibration__
 
-To set the proper height of the pen, home the printer, then compress the spring with one, drop the pen in and screw down with the other. Take note of the pen offset X and Y, as you need to compensate for them in the software (for the A1 it is 0x, 25y)
+To set the proper height of the pen, home the printer, then compress the spring with one, drop the pen in and screw down with the other. Take note of the pen offset X and Y, as you need to compensate for them in the software (for the A1 it is 0x, 25y).
 
 
 __Using the Software__
