@@ -26,7 +26,7 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           mkdir -p public
-          gh release download --pattern "*.html" --dir public
+          gh release download --repo ${{ github.repository }} --pattern "*.html" --dir public
           mv public/*.html public/index.html
 
       - name: Setup Pages
