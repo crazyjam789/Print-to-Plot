@@ -14,7 +14,8 @@ __Hardware Mounting__
 The recommended mounting hardware is that of the UMTS system. It is a pretty standardized system, and below are keep parts:
 - https://makerworld.com/en/models/2029113-modular-system-for-a1-p1-x1-series#profileId-2188110 (main file including A1, X1, P1 printer mounts as well as the attachments)
 - https://makerworld.com/en/models/3169691-p2s-x2d-mount-for-umts#profileId-3583429 (P2S/X2D printer mounts)
-
+- https://a.co/d/09tH7p10
+  
 You will also need a small screw to set the pen in, I used a small one from the AMS Lite top mount mod.
 
 DO NOT SECURE THE PEN IN THE HOLDER, WAIT UNTIL THE NEXT STEPS HAVE BEEN COMPLETED
